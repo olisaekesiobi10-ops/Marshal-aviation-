@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lagos Aviation Academy</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: #0a1f44;
+            color: #fff;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #00bfff;
+        }
+
+        .hero {
+            height: 90vh;
+            background: url('https://images.unsplash.com/photo-1504196606672-aef5c9cefc92') no-repeat center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: #00bfff;
+            color: #fff;
+            padding: 12px 25px;
+            border: none;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #007acc;
+        }
+
+        section {
+            padding: 60px 50px;
+        }
+
+        .about, .programs {
+            text-align: center;
+        }
+
+        .about h2, .programs h2 {
+            margin-bottom: 20px;
+            color: #0a1f44;
+        }
+
+        .program-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: #e6f7ff;
+        }
+
+        .contact {
+            background: #0a1f44;
+            color: #fff;
+            text-align: center;
+        }
+
+        footer {
+            background: #00bfff;
+            color: #ccc;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width: 768px){
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Lagos Aviation Academy</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Fly Your Future Today</h2>
+        <p>Professional Aviation Training in Lagos State</p>
+        <a href="#programs" class="btn">Explore Programs</a>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+        Lagos Aviation Academy is a leading aviation training institute based in Lagos State, Nigeria. 
+        We provide world-class pilot training, cabin crew certification, and aviation management programs 
+        designed to prepare students for global opportunities in the aviation industry.
+    </p>
+</section>
+
+<section id="programs" class="programs">
+    <h2>Our Programs</h2>
+
+    <div class="program-list">
+        <div class="card">
+            <h3>Pilot Training</h3>
+            <p>Private and Commercial Pilot License programs with modern flight simulation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cabin Crew Training</h3>
+            <p>Professional air hostess and flight attendant certification programs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Aviation Management</h3>
+            <p>Learn airport operations, airline management, and aviation logistics.</p>
+        </div>
+
+        <div class="card">
+            <h3>Aircraft Engineering</h3>
+            <p>Technical training in aircraft maintenance and engineering systems.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@lagosaviationacademy.com</p>
+    <p>Phone: +234 800 123 4567</p>
+    <p>Location: Ikeja, Lagos State, Nigeria</p>
+
+    <br>
+
+    <button class="btn" onclick="applyNow()">Apply Now</button>
+</section>
+
+<footer>
+    <p>&copy; 2026 Lagos Aviation Academy | All Rights Reserved</p>
+</footer>
+
+<script>
+    function applyNow() {
+        alert("Application portal coming soon!");
+    }
+</script>
+
+</body>
+</html>
